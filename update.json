@@ -1,0 +1,11 @@
+﻿{
+    "version":  "4.0.0",
+    "minimumVersion":  "4.0.0",
+    "mandatory":  false,
+    "fileName":  "LythuyetGPLX_Update.zip",
+    "downloadUrl":  "",
+    "sha256":  "B71907826E02B7A5FBEE1FE62AA37BD84E79EF6BF39D552202A18D6B9792BFAB",
+    "releaseNotes":  [
+                         "Cập nhật phiên bản 4.0.0."
+                     ]
+}
